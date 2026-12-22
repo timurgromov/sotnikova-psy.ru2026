@@ -86,3 +86,12 @@
 Для разбора YouTube, Instagram Reels или локального видео используй
 `ruslan-project-workflows:watch` или `~/.codex/skills/watch/SKILL.md`.
 Для других задач используй справочник Tamplates `../Yandex.Disk.localized/1. Проекты WibeCoding/Tamplates/docs/TOOL_REFERENCE.md`.
+
+## Создание сайтов
+
+UI route v1.6: интервью до макетов, модель этапа. `product-design-ux`/`marketing-launch` → контент/карта страниц, SEO → `design-atlas`.
+15–25 refs → 6–8, журнал, 6+ отрисованных направлений, ссылки. Жди выбора/явной делегации.
+Motion → `frontend-design`, admin/CRM/dashboard — `ui-ux-pro-max`.
+21st, `aiGenerationEnabled` → `21st-ai`, generated HTML — draft.
+`web-interface-guidelines` `frontend-responsive-layout-audit` `responsive-qa-gate` `web-ui-verify` `ui-change-proof`.
+Lead/event → live.
