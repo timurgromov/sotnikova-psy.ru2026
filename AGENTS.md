@@ -2,6 +2,16 @@
 
 Обязательные правила для любого нового агента, работающего в этом репозитории.
 
+## Code quality
+
+<!-- ponytail:start -->
+Ponytail 1.1.0. Code/bugs: `ponytail`; hard bugs: `diagnosing-bugs`;
+review/audit: `ponytail-review`/`ponytail-audit`; domain/design:
+`domain-modeling`/`codebase-design`; session retro: `retro`; explicit `$autopilot` for large builds.
+Use `ruslan-project-workflows:<skill>` or `~/.codex/skills/<skill>/SKILL.md`.
+Follow project checks, `TASKS.md` and release rules.
+<!-- ponytail:end -->
+
 ## Главный принцип
 
 Если пользователь просит изменить сайт, задача считается завершённой только тогда, когда:
